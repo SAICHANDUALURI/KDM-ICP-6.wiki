@@ -5,4 +5,6 @@ Here I had used the following 3 parameters
 1.eval_every :- Log perplexity is estimated every that many updates. Setting this to one slows down training by ~2x.
 2.passes :– Number of passes through the corpus during training.
 3.ns_conf :– Key word parameters propagated to gensim.utils.getNS() to get a Pyro4 Nameserved. Only used if distributed is set to True.
- 
+[Github](https://github.com/SAICHANDUALURI/KDM-ICP-6)
+[Colab](https://colab.research.google.com/drive/1YPorYJ6V6HSKDE5GImzG2UgEzcgRKhvI#scrollTo=NhVHZAdYK7)
+[Youtube](https://youtu.be/dOMhRXKdgcI)
